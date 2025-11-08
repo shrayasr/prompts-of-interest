@@ -1,0 +1,1 @@
+> Explain to a theoretical physicist what role ears play in maintaining balance. You can use technical language, diagrams. Limit 500 words. [Source](https://aiiq.substack.com/p/telling-an-llm-who-you-are)
